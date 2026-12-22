@@ -20,12 +20,6 @@ __readme__ = "README.md"
 __credits__ = [{"name": "Matthew Martin", "email": "matthewdeanmartin@gmail.com"}]
 __keywords__ = ["calendar2mastodon"]
 __license__ = "MIT"
-__requires_python__ = ">=3.10"
+__requires_python__ = ">=3.11"
 __status__ = "3 - Alpha"
-__dependencies__ = [
-    "httpx2>=2.0,<3",
-    "icalendar>=6.0.0",
-    "Mastodon.py>=1.8.0",
-    "tomli>=2.0.0; python_version < '3.11'",
-    "tzdata>=2024.1",
-]
+__dependencies__ = ["httpx2>=2.0,<3", "icalendar>=6.0.0", "Mastodon.py>=1.8.0", "tzdata>=2024.1"]
