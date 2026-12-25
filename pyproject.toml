@@ -30,7 +30,7 @@ dependencies = [
 Repository = "https://github.com/matthewdeanmartin/calendar2mastodon"
 Documentation = "https://calendar2mastodon.readthedocs.io/en/latest/"
 Changelog = "https://github.com/matthewdeanmartin/calendar2mastodon/blob/main/CHANGELOG.md"
-homepage = "https://github.com/matthewdeanmartin/calendar2mastodon"
+homepage = "https://matthewdeanmartin.github.io/calendar2mastodon/"
 issues = "https://github.com/matthewdeanmartin/calendar2mastodon/issues/"
 
 [project.scripts]
